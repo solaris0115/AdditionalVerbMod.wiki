@@ -73,6 +73,7 @@ Replace the existing Verb or add under it.
 ```
 ### Replace
 Points is include `<verbs>`.
+
 ```xml
 <li Class="PatchOperationReplace">
 	<xpath>*/ThingDef[defName="Weapon's defName"]/verbs</xpath>
@@ -124,16 +125,16 @@ Points is include `<verbs>`.
 					</value>
 				</li>
 				<!-- or if your weapon doesn't have comps use follow -->
-				<li Class="PatchOperationAdd">
-					<xpath>*/ThingDef[defName="Weapon's defName"]</xpath>
-					<value>
-						<comps>
-							<li>
-								<compClass>AdditionalVerb.Comp_VerbSaveable</compClass>
-							</li>
-						</comps>
-					</value>
-				</li>
+				<!-- <li Class="PatchOperationAdd"> -->
+					<!-- <xpath>*/ThingDef[defName="Weapon's defName"]</xpath> -->
+					<!-- <value> -->
+						<!-- <comps> -->
+							<!-- <li> -->
+								<!-- <compClass>AdditionalVerb.Comp_VerbSaveable</compClass> -->
+							<!-- </li> -->
+						<!-- </comps> -->
+					<!-- </value> -->
+				<!-- </li> -->
 				<li Class="PatchOperationAdd">
 					<xpath>*/ThingDef[defName="Weapon's defName"]/verbs</xpath>
 					<value>
