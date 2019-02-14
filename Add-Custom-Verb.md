@@ -1,3 +1,8 @@
+Custom Verb Need 2 things
+- Comp_VerbSaveable
+- VerbProperties_Custom
+
+
 ### Comp_VerbSaveable
 custom verb need **Comp_VerbSaveable**
 Add the following to the <comps> node
