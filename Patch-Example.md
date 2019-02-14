@@ -72,7 +72,7 @@ Replace the existing Verb or add under it.
 </li>
 ```
 ### Replace
-The point is whether to include **<verbs>**.
+Points is include `<verbs>`.
 ```xml
 <li Class="PatchOperationReplace">
 	<xpath>*/ThingDef[defName="Weapon's defName"]/verbs</xpath>
