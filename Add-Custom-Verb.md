@@ -4,7 +4,7 @@ Custom Verb Need 2 things
 
 
 ### Comp_VerbSaveable
-Add the following to the <comps> node
+Add the following to the `<comps>` node
 ```xml
 		<costList>
 			<Steel>60</Steel>
