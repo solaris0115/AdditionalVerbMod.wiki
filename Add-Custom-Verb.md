@@ -27,7 +27,7 @@ Custom verbs support the following
 - accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance. This allows to decrease or increase Accuracy.
 
 ```xml
-	<costList>
+		<costList>
 			<Steel>60</Steel>
 			<ComponentIndustrial>7</ComponentIndustrial>
 		</costList>
