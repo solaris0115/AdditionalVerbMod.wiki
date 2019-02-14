@@ -24,7 +24,7 @@ Custom verbs support the following
 - desc: Description of the verb.
 - label: The label to be displayed on the Command icon.
 - texPath: The location of Command icon's texture.
-- accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance. This allows to decrease or increase Accuracy.
+- accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance. This allows to decrease or increase statBase Accuracy.
 
 ```xml
 		<costList>
