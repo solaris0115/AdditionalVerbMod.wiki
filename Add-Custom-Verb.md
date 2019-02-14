@@ -1,5 +1,3 @@
-### How to add custom verb
-
 ### Comp_VerbSaveable
 custom verb need **Comp_VerbSaveable**
 Add the following to the <comps> node
