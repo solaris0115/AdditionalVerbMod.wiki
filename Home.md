@@ -1,4 +1,6 @@
 ![](https://github.com/jhjjgu0115/AdditionalVerbMod/blob/master/About/Preview.png?raw=true)  
-This mod kind of framework.
+RimWorld basically draws only 1 verb(topmost) in UI.
 
-It's allow to use multiple verbs.
+This mode supports multiple verbs for gun or sword in your mod.  
+It consists of two parts.  
+**Component** and **verb**.  
