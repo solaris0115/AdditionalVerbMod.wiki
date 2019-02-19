@@ -5,7 +5,7 @@ Custom verbs support the following
 - texPath: The location of Command icon's texture.
 - accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance.  
 This allows to decrease or increase statBase Accuracy.  
-ex)statBases.AccuracyMedium: 35%  
+statBases.AccuracyMedium: 35%  
 VerbProperties_Custom.accuracyMedium: 25%
 Totla MediumRange Accuracy: 55%
 
