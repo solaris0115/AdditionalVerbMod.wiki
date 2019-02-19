@@ -1,4 +1,8 @@
+### Compatibility Patch
+If you want to support this mod at the same time as vanilla, you need to patch it.  
+
 ### Base
+Below is a basic patch framework.  
 ```xml
 	<Operation Class="PatchOperationFindMod">
 		<mods>
@@ -7,16 +11,15 @@
 		<match Class="PatchOperationSequence">
 			<success>Always</success>
 			<operations>
-				<li Class="PatchOperationAdd or PatchOperationChange">
-				</li>
-				<li Class="Same as above">
-				</li>
+				...
 			</operations>
 		</match>
 	</Operation>
 ```
-### Add Comps
-If patch target Def has `<comps>` node
+### Add Comp_VerbSaveable
+The patching method depends on whether have Comps in your custom weapon Def.
+
+#### Comps exist
 ```xml
 <li Class="PatchOperationAdd">
 	<xpath>*/ThingDef[defName="Your Weapon's defName"]/comps</xpath>
