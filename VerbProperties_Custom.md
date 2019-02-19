@@ -6,7 +6,7 @@ Custom verbs support the following
 - accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance.  
 This allows to decrease or increase statBase Accuracy.  
 statBases.AccuracyMedium: 35%  
-VerbProperties_Custom.accuracyMedium: 25%
+VerbProperties_Custom.accuracyMedium: 25%  
 Totla MediumRange Accuracy: 55%
 
 ```xml
