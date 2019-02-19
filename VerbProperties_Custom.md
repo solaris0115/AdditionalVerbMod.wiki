@@ -1,32 +1,13 @@
-Custom Verb Need 2 things
-- Comp_VerbSaveable
-- VerbProperties_Custom
-
-
-### Comp_VerbSaveable
-Add the following to the `<comps>` node
-```xml
-		<costList>
-			<Steel>60</Steel>
-			<ComponentIndustrial>7</ComponentIndustrial>
-		</costList>
-		<comps>
-			<li>
-				<compClass>AdditionalVerb.Comp_VerbSaveable</compClass>
-			</li>
-			. . .
-		</comps>
-		<verbs>
-```
-
-
-
-### Custom Verb
+### VerbProperties_Custom
 Custom verbs support the following
 - desc: Description of the verb.
 - label: The label to be displayed on the Command icon.
 - texPath: The location of Command icon's texture.
-- accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance. This allows to decrease or increase statBase Accuracy.
+- accuracy(Touch/Short/Medium/Long): Bonus Accuracy based on distance.  
+This allows to decrease or increase statBase Accuracy.  
+ex)statBases.AccuracyMedium: 35%  
+VerbProperties_Custom.accuracyMedium: 25%
+Totla MediumRange Accuracy: 55%
 
 ```xml
 		<costList>
