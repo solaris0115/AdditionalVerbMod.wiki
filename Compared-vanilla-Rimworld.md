@@ -1,11 +1,16 @@
-### Compare with vanilla
-Rimworld basically supports only one verb.  
-Of course, you can add multiple verbs in weapon.  
-But it doesn't work properly.  
-
-Let's take a look at the differences between this mod and vanilla.  
+## Compare with vanilla
+Rimworld basically supports only one verb. Of course, you can add multiple verbs in weapon. But it doesn't work properly.  
+Let's take a look at the differences between this mod and vanilla.    
+  
+  
 
 ### Vanilla
+Let's try adding two verbs.  
+
+- First verb has **4 burst shots** & **medium range**.  
+- Second verb has **2 burst shot** & **long range**.  
+
+Below is additional verb in vanilla style.  
 ```xml
 <Comps/>
 <verbs>
@@ -36,3 +41,10 @@ Let's take a look at the differences between this mod and vanilla.
 	</li>
 </verbs>
 ```
+#### MouseOver Event & Command UI
+![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/RangeBug.png?raw=true)
+You can see two ranges at the same time on one button.  
+#### Start Targeting
+![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/onlyoneverb.png?raw=true)
+If you click on the command button and aim, only the first verb will be selected.  
+
