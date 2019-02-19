@@ -144,7 +144,4 @@ You can see the button for newly added verb and it works as expected.
 #### Start Targeting
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/StartTargetingWorks.png?raw=true)    
 Also targeting works same as the verb assigned.  
-
-If just add the verb as above, you can see that it doesn't work properly.  
-Also share the accuracy of the range with both verb.   
 Each accuracy rate or dscription, icon also works properly.  
