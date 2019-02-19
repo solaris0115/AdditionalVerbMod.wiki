@@ -52,7 +52,7 @@ Points is include `<verbs>`.
 
 ```xml
 <li Class="PatchOperationReplace">
-	<xpath>*/ThingDef[defName="Weapon's defName"]/verbs</xpath>
+	<xpath>*/ThingDef[defName="Gun_AssaultRifle"]/verbs</xpath>
 	<value>
 		<verbs>
 			<li Class="AdditionalVerb.VerbProperties_Custom">
@@ -114,7 +114,7 @@ Perform additional operations after patching.
 					</value>
 				</li>
 				<li Class="PatchOperationReplace">
-					<xpath>*/ThingDef[defName="Weapon's defName"]/verbs</xpath>
+					<xpath>*/ThingDef[defName="Gun_AssaultRifle"]/verbs</xpath>
 					<value>
 						<verbs>
 							<li Class="AdditionalVerb.VerbProperties_Custom">
