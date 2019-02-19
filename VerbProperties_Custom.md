@@ -14,6 +14,17 @@ However, instead of curved values along the distance, just add a fixed value.
 Only need to fill in the existing verb with class and additional information.  
 
 ```xml
+<desc>description that pops up when you hover your mouse over it.</desc>
+<label>Rapid Fire</label>
+<texPath>UI/Commands/Pew</texPath>
+<accuracyTouch>0.45</accuracyTouch>
+<accuracyShort>0.40</accuracyShort>
+<accuracyMedium>0.25</accuracyMedium>
+<accuracyLong>0</accuracyLong>
+```
+
+
+```xml
 <verbs>
 	<li Class="AdditionalVerb.VerbProperties_Custom">
 		<verbClass>Verb_Shoot</verbClass>
