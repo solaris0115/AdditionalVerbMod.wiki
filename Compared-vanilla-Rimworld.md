@@ -46,5 +46,10 @@ Below is additional verb in vanilla style.
 You can see two ranges at the same time on one button.  
 #### Start Targeting
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/onlyoneverb.png?raw=true)  
-If you click on the command button and aim, only the first verb will be selected.  
+If you click command button and aim, only first verb will be selected.  
+
+If just add the verb as above, you can see that it doesn't work properly.  
+Also share the accuracy of the range with both verb.  
+
+
 
