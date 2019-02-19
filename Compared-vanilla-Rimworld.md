@@ -42,9 +42,9 @@ Below is additional verb in vanilla style.
 </verbs>
 ```
 #### MouseOver Event & Command UI
-![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/RangeBug.png?raw=true)
+![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/RangeBug.png?raw=true)  
 You can see two ranges at the same time on one button.  
 #### Start Targeting
-![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/onlyoneverb.png?raw=true)
+![](https://github.com/jhjjgu0115/RimStorage/blob/master/Additional/onlyoneverb.png?raw=true)  
 If you click on the command button and aim, only the first verb will be selected.  
 
